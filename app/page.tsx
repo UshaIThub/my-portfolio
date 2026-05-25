@@ -18,13 +18,6 @@
         </p>
 
         <div className="flex gap-4">
-          <a
-  href="/RESUME.pdf"
-  download
-  className="border border-gray-500 px-6 py-3 rounded-xl hover:bg-white hover:text-black transition"
->
-  Download Resume
-</a>
           <button className="bg-white text-black px-6 py-3 rounded-xl font-semibold hover:scale-105 transition">
             View Projects
           </button>
@@ -69,7 +62,7 @@
 
         <div className="grid md:grid-cols-3 gap-8">
 
-          <div className="border border-gray-800 rounded-2xl p-6 hover:border-white hover:-translate-y-2 transition duration-300">
+          <div className="border border-gray-800 rounded-2xl p-6 hover:border-white hover:-translate-y-2transition duration-300">
             <h3 className="text-2xl font-semibold mb-4">
               Route Recall App
             </h3>
@@ -80,7 +73,7 @@
             </p>
           </div>
 
-          <div className="border border-gray-800 rounded-2xl p-6 hover:border-white hover:-translate-y-2 transition duration-300">
+          <div className="border border-gray-800 rounded-2xl p-6 hover:border-white transition duration-300">
             <h3 className="text-2xl font-semibold mb-4">
               Voice Assistant
             </h3>
@@ -91,7 +84,7 @@
             </p>
           </div>
 
-          <div className="border border-gray-800 rounded-2xl p-6 hover:border-white hover:-translate-y-2 transition duration-300">
+          <div className="border border-gray-800 rounded-2xl p-6 hover:border-white transition duration-300">
             <h3 className="text-2xl font-semibold mb-4">
               Crowd Counting System
             </h3>
@@ -106,38 +99,24 @@
       </section>
 
       {/* Contact */}
-     <section className="mt-32 text-center mb-20">
-  <h2 className="text-4xl font-bold mb-6">
-    Contact
-  </h2>
+      <section className="mt-32 text-center mb-20">
+        <h2 className="text-4xl font-bold mb-6">
+          Contact
+        </h2>
 
-  <div className="flex flex-col gap-4 text-gray-400">
+        <p className="text-gray-400 mb-3">
+          📧 usharathore4@gmail.com
+        </p>
 
-    <a
-      href="mailto:usharathore4@gmail.com"
-      className="hover:text-white"
-    >
-      📧 usharathore4@gmail.com
-    </a>
+        <p className="text-gray-400 mb-3">
+          💼 LinkedIn: linkedin.com/in/usha-rathore
+        </p>
 
-    <a
-      href="https://github.com/UshaIHub"
-      target="_blank"
-      className="hover:text-white"
-    >
-      💻 GitHub
-    </a>
+        <p className="text-gray-400">
+          💻 GitHub: github.com/UshalTHub
+        </p>
+      </section>
 
-    <a
-      href="https://linkedin.com/in/usha-rathore-437b7b2b2"
-      target="_blank"
-      className="hover:text-white"
-    >
-      💼 LinkedIn
-    </a>
-
-  </div>
-</section>
     </main>
   );
 }
